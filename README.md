@@ -77,20 +77,10 @@ responsible saving and spending habits.
 - Integrated AI personas, location-based analysis and interactive mapping.
 - **Technologies:** Python, FastAPI, OpenAI API, SQLite, Leaflet, OpenStreetMap.
 
-**5. CompliancePilot AI – AI-Powered Compliance Intelligence Platform**
-- Designed an intelligent compliance platform to analyse documents, identify regulatory risks and generate audit reports based on Malaysian regulations.
-- Implemented a multi-agent AI architecture and Retrieval-Augmented Generation (RAG) approach.
-- **Technologies:** Python, FastAPI, Next.js, PostgreSQL, ChromaDB, Tesseract OCR.
-
-**6. SmartScholar AI – Scholarship Recommendation System**
+**5. SmartScholar AI – Scholarship Recommendation System**
 - Developed a scholarship recommendation platform that matches students with suitable opportunities based on academic performance, household income and interests.
 - Implemented scholarship matching scores and AI-generated recommendations.
 - **Technologies:** TypeScript, React, Supabase, Gemini AI, Tailwind CSS.
-
-**7. MathLetics – Gamified Mathematics Learning Application**
-- Developed an Android application featuring interactive mathematics quizzes, student progress tracking, leaderboards and administrator management.
-- Implemented authentication and database operations using SQLite.
-- **Technologies:** Java, Android Studio, SQLite.
 
 ### 💻 Internship & Practical Development Projects
 
