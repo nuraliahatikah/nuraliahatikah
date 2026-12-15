@@ -72,7 +72,7 @@ through interactive financial guidance and educational activities.
 responsible saving and spending habits.
 - Technologies: Python, Flask, Flask-SQLAlchemy, SQLite, OpenAI GPT-4o-mini, HTML, CSS, JavaScript, Chart.js.
 
-**4. My-eGerak – Official Movement Tracking System****
+**4. My-eGerak – Official Movement Tracking System**
 - Developed a digital management platform to streamline administrative operations within the Learning Sector at Pejabat Pendidikan Daerah Kota Tinggi.
 - Implemented digital attendance, leave applications, task assignments, officer records, and reporting functionalities.
 - Aimed to reduce manual administrative processes and improve workflow efficiency.
