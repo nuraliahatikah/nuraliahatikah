@@ -30,7 +30,7 @@ I am actively looking for an internship placement to gain professional experienc
 | Details | Information |
 |---|---|
 | Position | Internship / Industrial Training |
-| Availability | 15 March 2027 – 18 June 2027 |
+| Availability | 15 March 2027 – 18 June 2027 (Open up to 6 months) |
 | Field of Interest | Software Development, IT, AI & Technology |
 | Location | Johor Bahru |
 
@@ -65,40 +65,23 @@ Throughout my academic journey, internship, and personal learning, I have worked
 - Implemented customer and administrator functionalities, order management, receipt generation, and expense tracking.
 - Technologies: Java, JSP, Servlets, MySQL, HTML, CSS.
 
-**3. **DuitSmart – AI-Powered Financial Literacy Chatbot**
+**3. DuitSmart – AI-Powered Financial Literacy Chatbot**
 - Developed an AI-powered financial literacy web application designed to help Malaysian teenagers improve money management skills 
 through interactive financial guidance and educational activities.
 - Implemented an AI chatbot, savings goal tracker, gamified financial learning activities, achievement rewards, and leaderboard to encourage 
 responsible saving and spending habits.
 - Technologies: Python, Flask, Flask-SQLAlchemy, SQLite, OpenAI GPT-4o-mini, HTML, CSS, JavaScript, Chart.js.
 
-**4. NomadNest AI – AI-Powered Neighborhood Lifestyle Simulator**
-- Developed an AI-powered platform that analyses neighbourhood facilities and generates 24-hour lifestyle simulations using geospatial data.
-- Integrated AI personas, location-based analysis and interactive mapping.
-- **Technologies:** Python, FastAPI, OpenAI API, SQLite, Leaflet, OpenStreetMap.
-
-**5. SmartScholar AI – Scholarship Recommendation System**
-- Developed a scholarship recommendation platform that matches students with suitable opportunities based on academic performance, household income and interests.
-- Implemented scholarship matching scores and AI-generated recommendations.
-- **Technologies:** TypeScript, React, Supabase, Gemini AI, Tailwind CSS.
-
-### 💻 Internship & Practical Development Projects
-
-**1. My-eGerak – Official Movement Tracking System****
+**4. My-eGerak – Official Movement Tracking System****
 - Developed a digital management platform to streamline administrative operations within the Learning Sector at Pejabat Pendidikan Daerah Kota Tinggi.
 - Implemented digital attendance, leave applications, task assignments, officer records, and reporting functionalities.
 - Aimed to reduce manual administrative processes and improve workflow efficiency.
 - Technologies: PHP, MySQL, HTML, CSS, JavaScript.
 
-**2. School Book Voucher Management Dashboard**
-- Developed an Excel-based dashboard to manage and monitor RM50 and RM100 school book voucher distributions.
-- Implemented student record searching, data filtering, and dashboard reporting to simplify information management.
-- Technologies: Microsoft Excel.
-
-**3. Google Sites – Officer Information Websites**
-- Created websites using Google Sites to organise and present officer information.
-- Focused on improving information accessibility and centralising relevant resources.
-- Technologies: Google Sites, Google Workspace.
+**5. SmartScholar AI – Scholarship Recommendation System**
+- Developed a scholarship recommendation platform that matches students with suitable opportunities based on academic performance, household income and interests.
+- Implemented scholarship matching scores and AI-generated recommendations.
+- **Technologies:** TypeScript, React, Supabase, Gemini AI, Tailwind CSS.
 
 ---
 
