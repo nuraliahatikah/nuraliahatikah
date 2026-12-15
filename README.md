@@ -2,15 +2,15 @@
 
 ### Computer Science Student | Aspiring Software Developer | Technology Enthusiast
 
-Passionate about transforming complex problems into practical, scalable, and user-friendly software solutions. I enjoy exploring new technologies, developing innovative applications, and continuously improving my technical skills through hands-on projects.
+Passionate about transforming complex problems into practical, scalable and user-friendly software solutions. I enjoy exploring new technologies, developing innovative applications and continuously improving my technical skills through hands-on projects.
 
 ---
 
 ## 🚀 About Me
 
-I'm a final-year **Bachelor of Computer Science (Hons.)** student at **Universiti Teknologi MARA (UiTM)** with a strong interest in software development, artificial intelligence, and data-driven applications.
+I'm a final-year **Bachelor of Computer Science (Hons.)** student at **Universiti Teknologi MARA (UiTM)** with a strong interest in software development, artificial intelligence and data-driven applications.
 
-I enjoy building software solutions that combine functionality, efficiency, and user experience. Through academic projects, personal experiments, and collaborative development, I continuously explore new technologies and strengthen my problem-solving and programming skills.
+I enjoy building software solutions that combine functionality, efficiency, and user experience. Through academic projects, personal experiments and collaborative development, I continuously explore new technologies and strengthen my problem-solving and programming skills.
 
 - 🎓 Final-year Computer Science student at UiTM.
 - 💻 Interested in Full-Stack Development, Software Engineering, and Artificial Intelligence.
@@ -25,7 +25,7 @@ I enjoy building software solutions that combine functionality, efficiency, and 
 
 <escape>🔎</escape> **Currently Seeking Internship Opportunities**
 
-I am actively looking for an internship placement to gain professional experience, apply my technical knowledge, and contribute to real-world software development projects.
+I am actively looking for an internship placement to gain professional experience, apply my technical knowledge and contribute to real-world software development projects.
 
 | Details | Information |
 |---|---|
@@ -34,7 +34,7 @@ I am actively looking for an internship placement to gain professional experienc
 | Field of Interest | Software Development, IT, AI & Technology |
 | Location | Johor Bahru |
 
-I look forward to learning from experienced professionals, collaborating with development teams, and contributing to meaningful projects.
+I look forward to learning from experienced professionals, collaborating with development teams and contributing to meaningful projects.
 
 ---
 
@@ -43,14 +43,14 @@ I look forward to learning from experienced professionals, collaborating with de
 - **Software Development:** Building functional and user-friendly applications.
 - **Web Development:** Developing responsive and dynamic web applications.
 - **Artificial Intelligence:** Exploring AI-powered solutions and intelligent systems.
-- **Machine Learning:** Working with data analysis, predictive models, and automation.
+- **Machine Learning:** Working with data analysis, predictive models and automation.
 - **Database Management:** Designing and managing structured databases.
 - **Problem Solving:** Applying programming and analytical thinking to solve real-world challenges.
 
 
 ## 🚀 Projects & Development Experience
 
-Throughout my academic journey, internship, and personal learning, I have worked on various software development projects involving web applications, database management, artificial intelligence, machine learning, and system development.
+Throughout my academic journey, internship, and personal learning, I have worked on various software development projects involving web applications, database management, artificial intelligence, machine learning and system development.
 
 ### 🎓 Academic & Final Year Projects
 
@@ -85,12 +85,12 @@ responsible saving and spending habits.
 
 ---
 
-I enjoy taking ideas from planning to implementation, exploring different technologies, and continuously improving my ability to develop practical software solutions.
+I enjoy taking ideas from planning to implementation, exploring different technologies and continuously improving my ability to develop practical software solutions.
 
 
 ## 📬 Let's Connect!
 
-I'm always open to connecting with fellow developers, learning from the tech community, and exploring internship opportunities.
+I'm always open to connecting with fellow developers, learning from the tech community and exploring internship opportunities.
 
 - **GitHub:** [@nuraliahatikah](https://github.com/nuraliahatikah)
 - **LinkedIn:** [Nuraliah Atikah](https://www.linkedin.com/in/nuraliah-atikah-016b202bb/)
