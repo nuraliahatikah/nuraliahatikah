@@ -74,11 +74,6 @@ I look forward to learning from experienced professionals, collaborating with de
 - Built with server-side authorisation, hashed credentials, rate limiting and double-booking prevention.
 - Tech: Next.js React TypeScript Tailwind CSS Prisma PostgreSQL Supabase Leaflet Vercel
 
-**4. 🍽️ OrderNow: Restaurant Ordering System**
-- Manages customer orders, staff information and restaurant operations.
-- Separate customer and administrator features, with order management, receipt generation and expense tracking.
-- Tech: Java JSP Servlets MySQL HTML CSS
-
 **5. 🏢 My-eGerak: Official Movement Tracking System**
 - Digital platform that streamlines administrative work in the Learning Sector, Pejabat Pendidikan Daerah Kota Tinggi.
 - Digital attendance, leave applications, task assignments, officer records and reporting, reducing manual processes.
