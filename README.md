@@ -49,39 +49,43 @@ I look forward to learning from experienced professionals, collaborating with de
 
 
 ## 🚀 Projects & Development Experience
+🎓 Academic, Competition & Final Year Projects
 
-Throughout my academic journey, internship, and personal learning, I have worked on various software development projects involving web applications, database management, artificial intelligence, machine learning and system development.
+**1. 🌊 ResQ: Disaster Humanitarian Aid Coordination System**
+Final Year Project (in progress)
+- Web platform that helps NGOs and the public coordinate humanitarian aid.
+- Random Forest machine learning model supports disaster prediction and decision-making.
+- Improves disaster information management and resource coordination.
+- Tech: Python Flask PostgreSQL Random Forest
 
-### 🎓 Academic & Final Year Projects
+**2. 🗺️ Jelajah Johor: Tourism Connectivity Platform**
+Johor Innovation Challenge 2026
+- Developed a full-stack tourism connectivity platform to help visitors discover and explore destinations across Johor.
+- Built as a competition entry, taking the idea from concept to a working web application.
+- Focused on connecting travellers with local tourism experiences through a user-friendly interface.
+- Tech: JavaScript HTML CSS
 
-**1. ResQ – Disaster Humanitarian Aid Coordination System (currently woking for final year project)**
-- Developed a web-based disaster management platform designed to support NGOs and the public in coordinating humanitarian aid.
-- Integrated a Random Forest machine learning model for disaster-related prediction and decision support.
-- Focused on improving disaster information management and resource coordination.
-- Technologies: Python, Flask, PostgreSQL, Random Forest, Machine Learning, Random Forest, Web Development, Database Management.
+**3. 🥗 WasteWise AI: Food Waste Reduction Platform**
+Road-To-DevFest : Buildathon George Town 2026
+- Developed a web application with the mission of minimising food waste.
+- Combines AI assistance with community sharing, so users can make better use of food and reduce what gets thrown away.
+- Encourages sustainable habits through a simple, user-friendly experience.
+- Tech: JavaScript HTML CSS
 
-**2. OrderNow – Restaurant Ordering System**
-- Developed a restaurant ordering system to manage customer orders, staff information, and restaurant operations.
-- Implemented customer and administrator functionalities, order management, receipt generation, and expense tracking.
-- Technologies: Java, JSP, Servlets, MySQL, HTML, CSS.
+**4. 🍽️ OrderNow: Restaurant Ordering System**
+- Manages customer orders, staff information and restaurant operations.
+- Separate customer and administrator features, with order management, receipt generation and expense tracking.
+- Tech: Java JSP Servlets MySQL HTML CSS
 
-**3. DuitSmart – AI-Powered Financial Literacy Chatbot**
-- Developed an AI-powered financial literacy web application designed to help Malaysian teenagers improve money management skills 
-through interactive financial guidance and educational activities.
-- Implemented an AI chatbot, savings goal tracker, gamified financial learning activities, achievement rewards, and leaderboard to encourage 
-responsible saving and spending habits.
-- Technologies: Python, Flask, Flask-SQLAlchemy, SQLite, OpenAI GPT-4o-mini, HTML, CSS, JavaScript, Chart.js.
+**5. 🏢 My-eGerak: Official Movement Tracking System**
+- Digital platform that streamlines administrative work in the Learning Sector, Pejabat Pendidikan Daerah Kota Tinggi.
+- Digital attendance, leave applications, task assignments, officer records and reporting, reducing manual processes.
+- Tech: PHP MySQL HTML CSS JavaScript
 
-**4. My-eGerak – Official Movement Tracking System**
-- Developed a digital management platform to streamline administrative operations within the Learning Sector at Pejabat Pendidikan Daerah Kota Tinggi.
-- Implemented digital attendance, leave applications, task assignments, officer records, and reporting functionalities.
-- Aimed to reduce manual administrative processes and improve workflow efficiency.
-- Technologies: PHP, MySQL, HTML, CSS, JavaScript.
-
-**5. SmartScholar AI – Scholarship Recommendation System**
-- Developed a scholarship recommendation platform that matches students with suitable opportunities based on academic performance, household income and interests.
-- Implemented scholarship matching scores and AI-generated recommendations.
-- **Technologies:** TypeScript, React, Supabase, Gemini AI, Tailwind CSS.
+**6. 🎓 SmartScholar AI: Scholarship Recommendation System**
+- Matches students with suitable scholarships based on academic performance, household income and interests.
+- Scholarship matching scores and AI-generated recommendations.
+- Tech: TypeScript React Supabase Gemini AI Tailwind CSS
 
 ---
 
