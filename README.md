@@ -10,10 +10,10 @@ Passionate about transforming complex problems into practical, scalable and user
 
 I'm a final-year **Bachelor of Computer Science (Hons.)** student at **Universiti Teknologi MARA (UiTM)**, focused on software development, artificial intelligence and data-driven applications. I like owning a project from planning to implementation, balancing functionality, efficiency and user experience.  Through academic projects, personal experiments and collaborative development, I continuously explore new technologies and strengthen my problem-solving and programming skills.
 
-💻 Interested in Full-Stack Development · Software Engineering · AI
-🤖 Exploring Machine Learning and AI-powered applications
-🌱 Enjoy building projects and experimenting with new technologies
-🔍 Passionate about problem-solving and developing meaningful technology solutions.
+- 💻 Interested in Full-Stack Development · Software Engineering · AI
+- 🤖 Exploring Machine Learning and AI-powered applications
+- 🌱 Enjoy building projects and experimenting with new technologies
+- 🔍 Passionate about problem-solving and developing meaningful technology solutions.
 
 ---
 
