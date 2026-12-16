@@ -48,28 +48,28 @@ I look forward to learning from experienced professionals, collaborating with de
 🎓 Academic, Competition & Final Year Projects
 
 **1. 🌊 ResQ: Disaster Humanitarian Aid Coordination System**
-Final Year Project (in progress)
+- Final Year Project (in progress)
 - Web platform that helps NGOs and the public coordinate humanitarian aid.
 - Random Forest machine learning model supports disaster prediction and decision-making.
 - Improves disaster information management and resource coordination.
 - Tech: Python Flask PostgreSQL Random Forest
 
 **2. 🗺️ Jelajah Johor: Tourism Connectivity Platform**
-Johor Innovation Challenge 2026
+- Johor Innovation Challenge 2026
 - Developed a full-stack tourism connectivity platform to help visitors discover and explore destinations across Johor.
 - Built as a competition entry, taking the idea from concept to a working web application.
 - Focused on connecting travellers with local tourism experiences through a user-friendly interface.
 - Tech: JavaScript HTML CSS
 
 **3. 🥗 WasteWise AI: Food Waste Reduction Platform**
-Road-To-DevFest : Buildathon George Town 2026
+- Road-To-DevFest : Buildathon George Town 2026
 - Developed a web application with the mission of minimising food waste.
 - Combines AI assistance with community sharing, so users can make better use of food and reduce what gets thrown away.
 - Encourages sustainable habits through a simple, user-friendly experience.
 - Tech: JavaScript HTML CSS
 
 **4.🏡 D'Teratak Bak: Homestay & Rental Management Platform**
-ILMUCode University Hackathon
+- ILMUCode University Hackathon
 - Developed a Malaysian accommodation platform that combines short-term homestay bookings and long-term rental management in one application, with full BM | EN bilingual support.
 - Built with server-side authorisation, hashed credentials, rate limiting and double-booking prevention.
 - Tech: Next.js React TypeScript Tailwind CSS Prisma PostgreSQL Supabase Leaflet Vercel
