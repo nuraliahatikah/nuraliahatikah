@@ -27,7 +27,7 @@ I am actively looking for an internship placement to gain professional experienc
 |---|---|
 | Position | Internship / Industrial Training |
 | Availability | 15 March 2027 – 18 June 2027 (Open up to 6 months) |
-| Field of Interest | Software Development, IT, AI & Technology |
+| Field of Interest | Software Development, Web Development, AI & Machine Learning |
 | Location | Johor Bahru |
 
 I look forward to learning from experienced professionals, collaborating with development teams and contributing to meaningful projects.
@@ -68,6 +68,12 @@ Road-To-DevFest : Buildathon George Town 2026
 - Encourages sustainable habits through a simple, user-friendly experience.
 - Tech: JavaScript HTML CSS
 
+**4.🏡 D'Teratak Bak: Homestay & Rental Management Platform**
+ILMUCode University Hackathon
+- Developed a Malaysian accommodation platform that combines short-term homestay bookings and long-term rental management in one application, with full BM | EN bilingual support.
+- Built with server-side authorisation, hashed credentials, rate limiting and double-booking prevention.
+- Tech: Next.js React TypeScript Tailwind CSS Prisma PostgreSQL Supabase Leaflet Vercel
+
 **4. 🍽️ OrderNow: Restaurant Ordering System**
 - Manages customer orders, staff information and restaurant operations.
 - Separate customer and administrator features, with order management, receipt generation and expense tracking.
@@ -78,15 +84,7 @@ Road-To-DevFest : Buildathon George Town 2026
 - Digital attendance, leave applications, task assignments, officer records and reporting, reducing manual processes.
 - Tech: PHP MySQL HTML CSS JavaScript
 
-**6. 🎓 SmartScholar AI: Scholarship Recommendation System**
-- Matches students with suitable scholarships based on academic performance, household income and interests.
-- Scholarship matching scores and AI-generated recommendations.
-- Tech: TypeScript React Supabase Gemini AI Tailwind CSS
-
 ---
-
-I enjoy taking ideas from planning to implementation, exploring different technologies and continuously improving my ability to develop practical software solutions.
-
 
 ## 📬 Let's Connect!
 
